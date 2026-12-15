@@ -1,4 +1,3 @@
-"""Упаковать полный CSV прогнозов в компактный текст для Stepik."""
 import argparse
 import base64
 import hashlib
