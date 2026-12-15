@@ -1,5 +1,3 @@
-"""Train and validate an Avito search ranker, then create the Stepik submission."""
-
 import argparse
 import gc
 import re
